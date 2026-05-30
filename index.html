@@ -1,0 +1,298 @@
+[7:31 p. m., 29/5/2026] Xavi⚽: <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FigTalent - Prototipo Oficial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #080C14; }
+        .neon-border-green { border: 1px solid rgba(57, 255, 20, 0.2); transition: all 0.3s ease; }
+        .neon-border-green:hover, .neon-border-green:focus { border-color: rgba(57, 255, 20, 1); box-shadow: 0 0 15px rgba(57, 255, 20, 0.4); }
+        .glass-panel { background: rgba(18, 26, 46, 0.75); backdro…
+[7:50 p. m., 29/5/2026] Xavi⚽: <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FigTalent - Plataforma Global Multiplataforma</title>
+    <!-- Tailwind CSS para el diseño adaptativo avanzado -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconos de FontAwesome para el toque deportivo, artístico y tecnológico -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #080C14; }
+        .neon-border-green { border: 1px solid rgba(57, 255, 20, 0.15); transition: all 0.3s ease; }
+        .neon-border-green:hover { border-color: rgba(57, 255, 20, 1); box-shadow: 0 0 15px rgba(57, 255, 20, 0.3); }
+        .glass-panel { background: rgba(18, 26, 46, 0.6); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+        .active-tab { color: #39FF14; text-shadow: 0 0 8px rgba(57, 255, 20, 0.6); }
+    </style>
+</head>
+<body class="text-white min-h-screen pb-24 md:pb-6 antialiased selection:bg-[#39FF14] selection:text-black">
+
+    <!-- BARRA SUPERIOR UNIVERSAL (Se adapta a PC, Tablet y Celular) -->
+    <header class="glass-panel sticky top-0 z-50 px-6 py-4 border-b border-gray-800/60 flex justify-between items-center max-w-7xl mx-auto md:rounded-b-2xl md:mt-2">
+        <div class="flex items-center gap-3">
+            <div class="w-3 h-3 bg-[#39FF14] rounded-full animate-pulse shadow-[0_0_8px_#39FF14]"></div>
+            <span class="text-xl md:text-2xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-[#00E5FF]">FigTalent</span>
+        </div>
+        
+        <!-- Menú de navegación para Pantallas Grandes (PC/Tablet) - Oculto en Celulares -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-400">
+            <a href="#" class="text-[#39FF14] hover:text-white transition flex items-center gap-2"><i class="fa-solid fa-house-chimney text-xs"></i> Inicio</a>
+            <button onclick="alert('Módulo de búsqueda de Talentos de Eight Academy')" class="hover:text-[#39FF14] transition flex items-center gap-2"><i class="fa-solid fa-user-ninja text-xs"></i> Talentos</button>
+            <button onclick="alert('Abriendo sección de Métricas de Rendimiento')" class="hover:text-[#39FF14] transition flex items-center gap-2"><i class="fa-solid fa-chart-pie text-xs"></i> Métricas</button>
+            <button onclick="alert('Abriendo Alianzas Estratégicas')" class="hover:text-[#39FF14] transition flex items-center gap-2"><i class="fa-solid fa-handshake-angle text-xs"></i> Alianzas</button>
+        </nav>
+
+        <!-- Botones de Acción de Esquina -->
+        <div class="flex items-center gap-4">
+            <button class="text-gray-400 hover:text-[#39FF14] transition relative">
+                <i class="fa-solid fa-bell text-lg"></i>
+                <span class="absolute top-0 right-0 w-2 h-2 bg-[#00E5FF] rounded-full"></span>
+            </button>
+            <div class="w-9 h-9 rounded-full bg-gradient-to-tr from-[#00E5FF] to-[#39FF14] p-[1.5px]">
+                <div class="w-full h-full bg-[#080C14] rounded-full flex items-center justify-center text-xs font-black text-[#39FF14]">8A</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR GRID ADAPTATIVO INTELIGENTE -->
+    <!-- En Celular: 1 columna | En Tablet: 2 columnas | En PC: 3 columnas -->
+    <main class="px-4 md:px-8 mt-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- PANEL DE BIENVENIDA (Ancho completo en pantallas grandes) -->
+        <section class="glass-panel p-6 rounded-2xl border border-gray-800/80 relative overflow-hidden shadow-xl md:col-span-2 lg:col-span-3">
+            <div class="absolute -right-12 -top-12 w-48 h-48 bg-[#00E5FF] opacity-10 rounded-full blur-3xl"></div>
+            <div class="absolute -left-12 -bottom-12 w-48 h-48 bg-[#39FF14] opacity-5 rounded-full blur-3xl"></div>
+            
+            <div class="max-w-3xl">
+                <span class="text-[10px] font-bold uppercase tracking-widest text-[#00E5FF] bg-cyan-950/40 px-2.5 py-1 rounded-full border border-cyan-800/30 mb-3 inline-block">Eight Academy Ecosystem</span>
+                <h1 class="text-2xl md:text-4xl font-black mb-3 leading-tight tracking-tight">Potencia tu Marca Personal</h1>
+                <p class="text-xs md:text-sm text-gray-400 leading-relaxed text-justify md:text-left">
+                    <strong class="text-white">FigTalent</strong> es una plataforma digital impulsada por <span class="text-[#39FF14] font-medium">inteligencia artificial</span> y <span class="text-[#00E5FF] font-medium">blockchain</span> que ayuda a jóvenes talentos deportivos, artísticos y tecnológicos a construir una identidad de marca sólida, aumentar su visibilidad y acceder a nuevas oportunidades mundiales desde cualquier dispositivo.
+                </p>
+            </div>
+        </section>
+
+        <!-- COLUMNA 1: PILARES DE TALENTO -->
+        <section class="space-y-3 h-full flex flex-col justify-between">
+            <div class="glass-panel p-5 rounded-2xl border border-gray-800/60 h-full space-y-4">
+                <h2 class="text-xs font-bold tracking-wider uppercase text-gray-400 flex items-center gap-2">
+                    <i class="fa-solid fa-star text-[#39FF14]"></i> Pilares de Talento
+                </h2>
+                <p class="text-xs text-gray-500">Selecciona una categoría para explorar el alcance:</p>
+                
+                <div class="grid grid-cols-3 md:grid-cols-1 gap-3">
+                    <button onclick="toggleSection('cat-deportes')" class="glass-panel p-4 rounded-xl text-center md:text-left neon-border-green flex flex-col md:flex-row items-center gap-3">
+                        <i class="fa-solid fa-running text-xl text-[#39FF14]"></i>
+                        <span class="text-[11px] md:text-xs font-bold tracking-tight">Deportes</span>
+                    </button>
+                    <button onclick="toggleSection('cat-arte')" class="glass-panel p-4 rounded-xl text-center md:text-left neon-border-green flex flex-col md:flex-row items-center gap-3">
+                        <i class="fa-solid fa-palette text-xl text-[#00E5FF]"></i>
+                        <span class="text-[11px] md:text-xs font-bold tracking-tight">Arte</span>
+                    </button>
+                    <button onclick="toggleSection('cat-tech')" class="glass-panel p-4 rounded-xl text-center md:text-left neon-border-green flex flex-col md:flex-row items-center gap-3">
+                        <i class="fa-solid fa-laptop-code text-xl text-purple-400"></i>
+                        <span class="text-[11px] md:text-xs font-bold tracking-tight">Tecnología</span>
+                    </button>
+                </div>
+                
+                <!-- Detalles Desplegables Adaptativos -->
+                <div class="mt-4 space-y-2">
+                    <div id="cat-deportes" class="hidden p-3 bg-[#080C14]/90 rounded-xl border border-gray-800/80 text-xs text-gray-400 animate-fadeIn">
+                        <span class="text-white font-bold block mb-1"><i class="fa-solid fa-volleyball text-[#39FF14] mr-1"></i> Deportes (Fútbol, Básquet, Voleibol...)</span>
+                        Estadísticas en tiempo real, rendimiento físico validado y automatización de videos de jugadas destacadas.
+                    </div>
+                    <div id="cat-arte" class="hidden p-3 bg-[#080C14]/90 rounded-xl border border-gray-800/80 text-xs text-gray-400 animate-fadeIn">
+                        <span class="text-white font-bold block mb-1"><i class="fa-solid fa-music text-[#00E5FF] mr-1"></i> Arte (Música, Danza, Actuación...)</span>
+                        Portafolio inteligente multimedia para alojar canciones, clips de video o galerías artísticas seguras.
+                    </div>
+                    <div id="cat-tech" class="hidden p-3 bg-[#080C14]/90 rounded-xl border border-gray-800/80 text-xs text-gray-400 animate-fadeIn">
+                        <span class="text-white font-bold block mb-1"><i class="fa-solid fa-microchip text-purple-400 mr-1"></i> Tecnología (Código, Robótica...)</span>
+                        Integración con repositorios, demostración de prototipos y certificados técnicos directos de tus profesores.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLUMNA 2: INTELIGENCIA ARTIFICIAL -->
+        <section class="glass-panel p-5 rounded-2xl border border-gray-800/60 relative flex flex-col justify-between">
+            <div class="absolute right-6 top-6 text-emerald-500/10 text-5xl hidden lg:block"><i class="fa-solid fa-brain"></i></div>
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-9 h-9 rounded-xl bg-green-500/10 flex items-center justify-center text-[#39FF14] border border-green-500/20">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm md:text-base">🤖 Inteligencia Artificial Integrada</h3>
+                        <p class="text-[10px] text-gray-400">Copiloto estratégico multimedia</p>
+                    </div>
+                </div>
+                <ul class="space-y-3 text-xs md:text-sm text-gray-300">
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-square-rss text-[#39FF14] mt-0.5"></i> <span><strong>Contenido Inteligente:</strong> Crea copys automatizados, ideas de posts y guiones de alto impacto.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-compass-drafting text-[#39FF14] mt-0.5"></i> <span><strong>Diseño y Promoción:</strong> Recomienda e impulsa mejoras visuales automáticas para tu material.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-chart-radar text-[#39FF14] mt-0.5"></i> <span><strong>Tendencias Mundiales:</strong> Analiza redes sociales y sugiere el momento exacto y la estrategia ideal para publicar.</span></li>
+                </ul>
+            </div>
+            <div class="mt-4 pt-3 border-t border-gray-800/40 text-[11px] text-gray-500 flex justify-between items-center">
+                <span>IA Estado: Activo y Escaneando</span>
+                <span class="w-2 h-2 bg-[#39FF14] rounded-full animate-ping"></span>
+            </div>
+        </section>
+
+        <!-- COLUMNA 3: BLOCKCHAIN & IDENTIDAD DIGITAL -->
+        <section class="glass-panel p-5 rounded-2xl border border-gray-800/60 bg-gradient-to-b from-[#121A2E] to-[#0a1120] flex flex-col justify-between">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-9 h-9 rounded-xl bg-cyan-500/10 flex items-center justify-center text-[#00E5FF] border border-cyan-500/20">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-sm md:text-base">🔗 Seguridad Blockchain Inmutable</h3>
+                        <p class="text-[10px] text-gray-400">Identidades blindadas e incorruptibles</p>
+                    </div>
+                </div>
+                <p class="text-xs md:text-sm text-gray-400 mb-4 leading-relaxed">
+                    Protegemos el perfil de los jóvenes talentos mediante tecnología de cadena de bloques. Tus medallas, títulos, diplomas y marcas obtenidas quedan grabados permanentemente, eliminando datos falsos y generando confianza absoluta ante cazatalentos internacionales.
+                </p>
+            </div>
+            <div class="bg-[#080C14]/90 p-3 rounded-xl border border-gray-800 text-[10px] font-mono flex items-center justify-between">
+                <span class="text-cyan-400"><i class="fa-solid fa-lock text-[8px] mr-1"></i> Web3 Encrypted Block</span>
+                <span class="text-[#39FF14] font-bold">✓ REGISTRO OFICIAL</span>
+            </div>
+        </section>
+
+        <!-- COLUMNA 4: MARCA PERSONAL -->
+        <section class="glass-panel p-5 rounded-2xl border border-gray-800/60 flex flex-col justify-between">
+            <div>
+                <h3 class="font-bold text-white mb-3 text-sm md:text-base flex items-center gap-2">
+                    <i class="fa-solid fa-chart-line text-[#00E5FF]"></i> 📈 Suite de Marca Personal
+                </h3>
+                <p class="text-xs text-gray-400 mb-3">Herramientas profesionales integradas para gestionar tu ecosistema:</p>
+            </div>
+            <div class="grid grid-cols-1 gap-2.5 text-xs">
+                <div class="bg-[#080C14]/60 p-3 rounded-xl border border-gray-800/80 flex items-center gap-3">
+                    <i class="fa-solid fa-bezier-curve text-[#39FF14] text-lg"></i>
+                    <div>
+                        <span class="font-bold text-white block">Identidad Visual Avanzada</span>
+                        <span class="text-gray-500 text-[11px]">Diseño guiado de logotipos, tipografías y banners corporativos.</span>
+                    </div>
+                </div>
+                <div class="bg-[#080C14]/60 p-3 rounded-xl border border-gray-800/80 flex items-center gap-3">
+                    <i class="fa-solid fa-sliders text-purple-400 text-lg"></i>
+                    <div>
+                        <span class="font-bold text-white block">Gestión y Multi-Posting</span>
+                        <span class="text-gray-500 text-[11px]">Monitorea alcances, programa publicaciones y mide tus métricas unificadas.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLUMNA 5: IMPACTO SOCIAL (ODS INTERACTIVO) -->
+        <section class="glass-panel p-5 rounded-2xl border border-gray-800/60 md:col-span-1 lg:col-span-2">
+            <h3 class="font-bold text-white mb-2 text-sm md:text-base flex items-center gap-2">
+                <i class="fa-solid fa-earth-americas text-emerald-400"></i> 🌎 Impacto Social y Objetivos Sostenibles (ODS)
+            </h3>
+            <p class="text-[11px] text-gray-500 mb-4">Haz clic en cada ODS para ver cómo FigTalent transforma el entorno social y tecnológico:</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <!-- ODS 4 -->
+                <div class="space-y-1">
+                    <div onclick="toggleSection('ods-4')" class="bg-[#080C14] p-2.5 rounded-xl border border-gray-800 flex justify-between items-center cursor-pointer hover:border-red-500/40 transition">
+                        <span class="text-xs text-red-400"><span class="bg-red-500/10 border border-red-500/20 px-2 py-0.5 rounded mr-2 text-[10px] font-bold">ODS 4</span>Educación de Calidad</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-gray-500"></i>
+                    </div>
+                    <div id="ods-4" class="hidden p-2 text-[11px] text-gray-400 bg-slate-900/20 rounded-lg border border-gray-800/40">Desarrollo sistemático de branding, alfabetización en IA y competencias de marketing digital avanzado.</div>
+                </div>
+
+                <!-- ODS 3 -->
+                <div class="space-y-1">
+                    <div onclick="toggleSection('ods-3')" class="bg-[#080C14] p-2.5 rounded-xl border border-gray-800 flex justify-between items-center cursor-pointer hover:border-emerald-500/40 transition">
+                        <span class="text-xs text-emerald-400"><span class="bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded mr-2 text-[10px] font-bold">ODS 3</span>Salud y Bienestar</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-gray-500"></i>
+                    </div>
+                    <div id="ods-3" class="hidden p-2 text-[11px] text-gray-400 bg-slate-900/20 rounded-lg border border-gray-800/40">Fomento activo de la actividad deportiva organizada y la expresión artística para una mente y cuerpo sanos.</div>
+                </div>
+
+                <!-- ODS 5 -->
+                <div class="space-y-1">
+                    <div onclick="toggleSection('ods-5')" class="bg-[#080C14] p-2.5 rounded-xl border border-gray-800 flex justify-between items-center cursor-pointer hover:border-orange-400/40 transition">
+                        <span class="text-xs text-orange-400"><span class="bg-orange-400/10 border border-orange-400/20 px-2 py-0.5 rounded mr-2 text-[10px] font-bold">ODS 5</span>Igualdad de Género</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-gray-500"></i>
+                    </div>
+                    <div id="ods-5" class="hidden p-2 text-[11px] text-gray-400 bg-slate-900/20 rounded-lg border border-gray-800/40">Visibilidad impulsada de forma neutra y justa, eliminando brechas de género en patrocinios.</div>
+                </div>
+
+                <!-- ODS 8 -->
+                <div class="space-y-1">
+                    <div onclick="toggleSection('ods-8')" class="bg-[#080C14] p-2.5 rounded-xl border border-gray-800 flex justify-between items-center cursor-pointer hover:border-cyan-400/40 transition">
+                        <span class="text-xs text-cyan-400"><span class="bg-cyan-400/10 border border-cyan-400/20 px-2 py-0.5 rounded mr-2 text-[10px] font-bold">ODS 8</span>Trabajo y Crecimiento</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-gray-500"></i>
+                    </div>
+                    <div id="ods-8" class="hidden p-2 text-[11px] text-gray-400 bg-slate-900/20 rounded-lg border border-gray-800/40">Profesionalización temprana que permite acuerdos monetarios claros, transparentes y seguros gracias a Web3.</div>
+                </div>
+
+                <!-- ODS 9 -->
+                <div class="space-y-1 sm:col-span-2">
+                    <div onclick="toggleSection('ods-9')" class="bg-[#080C14] p-2.5 rounded-xl border border-gray-800 flex justify-between items-center cursor-pointer hover:border-blue-400/40 transition">
+                        <span class="text-xs text-blue-400"><span class="bg-blue-400/10 border border-blue-400/20 px-2 py-0.5 rounded mr-2 text-[10px] font-bold">ODS 9</span>Industria, Innovación e Infraestructura</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-gray-500"></i>
+                    </div>
+                    <div id="ods-9" class="hidden p-2 text-[11px] text-gray-400 bg-slate-900/20 rounded-lg border border-gray-800/40">Infraestructura tecnológica descentralizada que democratiza las herramientas de éxito digital para toda la juventud de Eight Academy.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLUMNA 6: OPORTUNIDADES & COMUNIDAD -->
+        <section class="grid grid-cols-2 gap-4 md:col-span-2 lg:col-span-3">
+            <div class="glass-panel p-5 rounded-2xl border border-gray-800/60 text-center relative overflow-hidden group cursor-pointer hover:border-yellow-500/30 transition">
+                <i class="fa-solid fa-award text-yellow-400 text-2xl mb-1.5 block"></i>
+                <h4 class="text-sm font-bold text-white">🌟 Oportunidades Globales</h4>
+                <p class="text-xs text-gray-500 mt-1">Descubre e inscríbete en concursos, becas exclusivas, eventos masivos y postulaciones a patrocinios de marcas globales.</p>
+            </div>
+            <div class="glass-panel p-5 rounded-2xl border border-gray-800/60 text-center relative overflow-hidden group cursor-pointer hover:border-cyan-500/30 transition">
+                <i class="fa-solid fa-users-rectangle text-[#00E5FF] text-2xl mb-1.5 block"></i>
+                <h4 class="text-sm font-bold text-white">👥 Red de Comunidad</h4>
+                <p class="text-xs text-gray-500 mt-1">Conexión directa uno a uno entre talentos emergentes, mentores calificados, entrenadores expertos e instituciones mundiales.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BARRA DE NAVEGACIÓN INFERIOR (Solo visible en Celulares) -->
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 glass-panel border-t border-gray-800/80 py-3 px-8 flex justify-between items-center z-50 rounded-t-2xl shadow-[0_-5px_20px_rgba(0,0,0,0.5)]">
+        <button class="flex flex-col items-center gap-1 active-tab">
+            <i class="fa-solid fa-house-chimney text-base"></i>
+            <span class="text-[9px] font-medium">Inicio</span>
+        </button>
+        <button onclick="alert('Sección de perfiles en desarrollo')" class="flex flex-col items-center gap-1 text-gray-500 hover:text-white transition">
+            <i class="fa-solid fa-user-ninja text-base"></i>
+            <span class="text-[9px] font-medium">Talentos</span>
+        </button>
+        <button onclick="alert('Abriendo sección analítica')" class="flex flex-col items-center gap-1 text-gray-500 hover:text-white transition">
+            <i class="fa-solid fa-chart-pie text-base"></i>
+            <span class="text-[9px] font-medium">Métricas</span>
+        </button>
+        <button onclick="alert('Sección de alianzas e instituciones')" class="flex flex-col items-center gap-1 text-gray-500 hover:text-white transition">
+            <i class="fa-solid fa-handshake-angle text-base"></i>
+            <span class="text-[9px] font-medium">Alianzas</span>
+        </button>
+    </nav>
+
+    <!-- CONTROL DE DESPLEGABLES -->
+    <script>
+        function toggleSection(id) {
+            const element = document.getElementById(id);
+            if (element.classList.contains('hidden')) {
+                element.classList.remove('hidden');
+                element.classList.add('block');
+            } else {
+                element.classList.add('hidden');
+                element.classList.remove('block');
+            }
+        }
+    </script>
+</body>
+</html>
